@@ -10,11 +10,13 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## 사이트 글과 이 사이트가 만든 것 · Site text and this project's own contributions — CC BY 4.0
+## 사이트 글과 이 사이트가 만든 것 · Site text and this project's own contributions — CC BY-NC 4.0
 
-사이트의 글, 그림, 셈 규칙과 신뢰도 확인의 설계는 크리에이티브 커먼즈 저작자표시 4.0 국제(CC BY 4.0)로 내놓습니다. https://creativecommons.org/licenses/by/4.0/deed.ko
+사이트의 글, 그림, 셈 규칙과 신뢰도 확인의 설계 가운데 엮은이에게 권리가 있는 부분은 크리에이티브 커먼즈 저작자표시-비영리 4.0 국제(CC BY-NC 4.0)로 내놓습니다. 이 요약은 이해를 돕기 위한 것이고 조건은 라이선스 원문에 따릅니다. https://creativecommons.org/licenses/by-nc/4.0/deed.ko
 
-The site text, figures, counting rules and the design of the reliability checks are released under Creative Commons Attribution 4.0 International (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/
+To the extent the editor holds rights in them, the site text, figures, counting rules and the design of the reliability checks are released under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). This summary is for convenience; the terms are those of the license itself. https://creativecommons.org/licenses/by-nc/4.0/
+
+이 조건은 2026년 12월 12일 커밋부터 적용됩니다. 그 전 커밋으로 공개된 자료는 그때 붙어 있던 조건(CC BY 4.0)을 그대로 따릅니다. · These terms apply from the commit of 12 December 2026. Material published in earlier commits remains under the terms it carried then (CC BY 4.0).
 
 원문 인용은 짧은 인용이며 이 라이선스의 대상이 아닙니다. 인용한 연구 문헌의 권리는 각 저작권자에게 있습니다. · Quotations from the sources are short quotations and are not licensed here; rights in the cited studies remain with their holders.
 
@@ -23,6 +25,10 @@ The site text, figures, counting rules and the design of the reliability checks 
 이 표들은 국사편찬위원회가 공공데이터포털에 공공누리 제1유형(출처표시)으로 개방한 자료의 2차적 저작물입니다. 아래 출처 표시를 유지하는 조건으로 이용·변경·재배포할 수 있습니다.
 
 The tables are derivative works of public data released by the National Institute of Korean History at data.go.kr under the Korea Open Government License (KOGL) Type 1 (attribution). They may be used, modified and redistributed as long as the following attribution is kept:
+
+이 표에서 엮은이가 만든 부분(집계·구간 나누기·코딩)도 위와 같이 CC BY-NC 4.0 으로 내놓습니다. 원자료 「조선시대 법령자료」 면의 설명문이 비상업적 이용을 적고 있어 그에 맞춘 것입니다. 원자료의 출처 표시는 아래 문구대로 유지해 주십시오.
+
+The editor's own contributions in these tables (counts, segmentation, coding) are likewise released under CC BY-NC 4.0, in line with the non-commercial wording on the page of the "Joseon legal materials" source. Please keep the source attribution below.
 
 > 본 저작물은 '교육부 국사편찬위원회'가 공공누리 제1유형으로 개방한 '한국사데이터베이스 정보_조선시대 법령자료'(https://www.data.go.kr/data/15060103/fileData.do)와 '조선왕조실록 정보_실록원문'(https://www.data.go.kr/data/15053647/fileData.do)을 이용하였으며, 해당 저작물은 공공데이터포털에서 무료로 내려받을 수 있습니다.
 
